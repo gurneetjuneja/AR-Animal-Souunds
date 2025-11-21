@@ -1,0 +1,10 @@
+# ninja log v5
+24	7213	7847429125151581	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	945e51bac5905701
+46	7315	7847429126770526	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	fc1ecb45512aa5b5
+60	7349	7847429127255450	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	41408ce17f9356a7
+83	7547	7847429129266120	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	cd62f06d38b20218
+0	7896	7847429132043098	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	77530b64e2c94039
+71	8782	7847429140855436	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	c9908ae8a155187f
+35	9087	7847429144330427	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	356ff732ee349319
+12	9416	7847429147905092	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a0bb5ba3e1076ecd
+9417	10033	7847429154052490	H:/Unity Installations/unity projects/AR-Based Animal Sounds/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1q2l71a7/obj/arm64-v8a/libgame.so	d11b6adb64a0cb07

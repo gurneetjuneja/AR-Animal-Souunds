@@ -1,0 +1,2 @@
+H:\Unity Installations\unity projects\AR-Based Animal Sounds\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+H:\Unity Installations\unity projects\AR-Based Animal Sounds\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

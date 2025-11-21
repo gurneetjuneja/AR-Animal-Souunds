@@ -1,0 +1,1 @@
+H:\Unity Installations\unity projects\AR-Based Animal Sounds\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\1q2l71a7\obj\arm64-v8a
